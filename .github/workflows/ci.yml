@@ -23,7 +23,7 @@ jobs:
       - run: python3 scripts/data/06_lint.py
       - run: npx playwright install --with-deps chromium
       - run: node scripts/tests/screenshot.mjs
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: screenshot-regression
